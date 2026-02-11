@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CreatorVault — Premium Digital Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+    <div class="noise"></div>
+    <header class="site-header" id="siteHeader">
+      <nav class="navbar container">
+        <a class="brand" href="#home">
+          <span class="brand-orb"></span>
+          <span>CreatorVault</span>
+        </a>
+        <div class="nav-pills">
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#bundle">Bundles</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-actions">
+          <a class="link-btn" href="#">Login</a>
+          <a class="primary-btn" href="#products">Browse Products</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container section" id="home">
+        <div class="hero-copy glass reveal">
+          <span class="badge">Premium Digital Vault</span>
+          <h1>
+            Premium Digital Products
+            <span>Instant Download. Lifetime Access.</span>
+          </h1>
+          <p>
+            Templates, prompts, UI kits, and playbooks built for creators & teams.
+          </p>
+          <div class="cta-row">
+            <button class="primary-btn pulse" data-scroll="#products">Explore Products</button>
+            <button class="ghost-btn" data-scroll="#products">View Best Sellers</button>
+          </div>
+        </div>
+        <aside class="hero-preview glass reveal floating">
+          <span class="hud">Vault Preview</span>
+          <div class="preview-item">
+            <div>
+              <h4>Prompt Conversion Pack</h4>
+              <p>50 high-converting prompt frameworks</p>
+            </div>
+            <strong>$39</strong>
+          </div>
+          <div class="preview-item">
+            <div>
+              <h4>Notion Revenue OS</h4>
+              <p>Creator business command center</p>
+            </div>
+            <strong>$49</strong>
+          </div>
+          <div class="preview-item">
+            <div>
+              <h4>UI Motion Blocks</h4>
+              <p>Drop-in motion patterns for SaaS</p>
+            </div>
+            <strong>$29</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="social-proof container reveal">
+        <div><strong>10,000+</strong><span>Downloads</span></div>
+        <div><strong>4.9/5</strong><span>Average Rating</span></div>
+        <div><strong>99.8%</strong><span>Instant Access Success</span></div>
+        <div><strong>24/7</strong><span>Secure Checkout</span></div>
+      </section>
+
+      <section class="container section" id="products">
+        <div class="section-head reveal">
+          <h2>Curated digital assets for modern creators</h2>
+          <div class="filters glass">
+            <input id="searchInput" type="search" placeholder="Search products..." />
+            <select id="priceFilter" aria-label="Filter by price">
+              <option value="all">All prices</option>
+              <option value="under40">Under $40</option>
+              <option value="40to70">$40 - $70</option>
+              <option value="over70">Over $70</option>
+            </select>
+          </div>
+        </div>
+        <div id="categoryChips" class="category-chips reveal"></div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section class="container section bundle glass reveal" id="bundle">
+        <div>
+          <p class="eyebrow">Featured Bundle</p>
+          <h2>Ultimate Creator Bundle</h2>
+          <p>200+ premium assets and systems — save 70% today.</p>
+          <ul>
+            <li>Prompt systems for marketing, sales, and ops</li>
+            <li>Advanced Notion templates + automation docs</li>
+            <li>SaaS landing page and dashboard UI blocks</li>
+            <li>Commercial license with lifetime updates</li>
+          </ul>
+          <button class="primary-btn" id="bundleAdd">Get the Bundle</button>
+        </div>
+        <div class="bundle-stack">
+          <article class="glass stack-card">Prompt Vault</article>
+          <article class="glass stack-card">Template Arsenal</article>
+          <article class="glass stack-card">UI Kit Matrix</article>
+        </div>
+      </section>
+
+      <section class="container section benefits" id="benefits">
+        <article class="glass reveal">⚡ Instant Download</article>
+        <article class="glass reveal">♾️ Lifetime Updates</article>
+        <article class="glass reveal">🛡️ Commercial License</article>
+        <article class="glass reveal">🎯 High-Quality Assets</article>
+        <article class="glass reveal">🧠 Designed for Creators</article>
+        <article class="glass reveal">🔒 Secure Checkout</article>
+      </section>
+
+      <section class="container section how glass reveal" id="how">
+        <h2>How it works</h2>
+        <div class="timeline">
+          <div class="timeline-dot"></div>
+          <div>1. Choose Product</div>
+          <div>2. Pay Securely</div>
+          <div>3. Download Instantly</div>
+        </div>
+      </section>
+
+      <section class="container section" id="reviews">
+        <div class="section-head reveal"><h2>Verified creator reviews</h2></div>
+        <div class="reviews-wrap">
+          <button class="carousel-btn" id="prevReview" aria-label="Previous review">‹</button>
+          <div id="reviewTrack" class="review-track"></div>
+          <button class="carousel-btn" id="nextReview" aria-label="Next review">›</button>
+        </div>
+      </section>
+
+      <section class="container section" id="pricing">
+        <div class="section-head reveal">
+          <h2>Flexible pricing options</h2>
+          <div class="pricing-mode glass">
+            <button class="mode-btn active" data-mode="single">Single products</button>
+            <button class="mode-btn" data-mode="bundle">Bundle pricing</button>
+          </div>
+        </div>
+        <div id="pricingCards" class="pricing-grid"></div>
+      </section>
+
+      <section class="container section" id="faq">
+        <h2 class="reveal">Frequently asked questions</h2>
+        <div class="faq-list">
+          <details class="glass reveal">
+            <summary>How fast do I get access after purchase?</summary>
+            <p>Immediately after checkout. You receive a secure download vault link in seconds.</p>
+          </details>
+          <details class="glass reveal">
+            <summary>Can I use these assets for client work?</summary>
+            <p>Yes. Most assets include commercial usage rights. Check each product license note for details.</p>
+          </details>
+          <details class="glass reveal">
+            <summary>Are updates included?</summary>
+            <p>All products include lifetime updates unless explicitly stated otherwise.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="container section final-cta glass reveal">
+        <h2>Ready to unlock the vault?</h2>
+        <p>Instant access • Secure checkout • Download anytime</p>
+        <div class="cta-row">
+          <a class="ghost-btn" href="#products">Browse Products</a>
+          <a class="primary-btn" href="#bundle">Get Bundle</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <div>
+        <strong>CreatorVault</strong>
+        <p>Premium digital assets for serious builders.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Support</a>
+        <a href="#">Terms</a>
+        <a href="#">Refund policy</a>
+        <a href="#">License</a>
+      </div>
+      <form class="email-capture glass">
+        <label for="emailInput">Get free vault drops</label>
+        <div>
+          <input id="emailInput" type="email" placeholder="Email address" required />
+          <button type="submit">Join</button>
+        </div>
+      </form>
+    </footer>
+
+    <aside class="cart-drawer glass" id="cartDrawer" aria-live="polite">
+      <div class="cart-head">
+        <h3>Cart</h3>
+        <button id="closeCart">✕</button>
+      </div>
+      <ul id="cartItems"></ul>
+      <div class="cart-foot">
+        <p>License: Personal + Commercial usage where stated.</p>
+        <p class="cart-total">Total: <strong id="cartTotal">$0</strong></p>
+        <button class="primary-btn checkout-btn">Checkout</button>
+      </div>
+    </aside>
+    <button class="cart-fab" id="openCart">Cart (<span id="cartCount">0</span>)</button>
+
+    <dialog id="productModal" class="product-modal glass">
+      <button id="closeModal" class="modal-close">✕</button>
+      <div id="modalContent"></div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
